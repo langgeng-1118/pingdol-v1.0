@@ -2,9 +2,13 @@
 
 Game Ping Dol (Tic-Tac-Toe / X dan O) 3x3 berbasis web, dalam satu file HTML. **X berwarna merah** dan **O berwarna hijau**, digambar seperti coretan spidol di halaman buku tulis bergaris.
 
+## Main langsung
+
+https://langgeng-1118.github.io/pingdol-v1.0/
+
 ## Cara main
 
-Unduh atau clone repo ini, lalu buka `ping-dol.html` di browser. Tidak perlu instalasi apa pun.
+Atau unduh atau clone repo ini, lalu buka `ping-dol.html` di browser. Tidak perlu instalasi apa pun.
 
 - Pemain bergantian mengisi kotak kosong dengan X atau O.
 - Yang pertama membuat 3 tanda sejajar (mendatar, menurun, atau diagonal) menang.
@@ -25,4 +29,5 @@ Unduh atau clone repo ini, lalu buka `ping-dol.html` di browser. Tidak perlu ins
 | File | Isi |
 |---|---|
 | `ping-dol.html` | Game-nya |
+| `index.html` | Halaman utama GitHub Pages, langsung membuka game |
 | `prompt-ping-dol.md` | Prompt yang dipakai untuk membuat game ini |
