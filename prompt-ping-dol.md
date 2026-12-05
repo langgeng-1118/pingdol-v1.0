@@ -49,12 +49,17 @@ Buatkan saya game Ping Dol (Tic-Tac-Toe / X dan O) berbasis web dalam satu file 
    - Simpan game dengan nama ping-dol.html di folder pingdol, bersama file prompt ini.
    - Buat README.md (Bahasa Indonesia) berisi link main langsung, cara main, fitur, dan daftar file.
    - Buat index.html yang langsung membuka ping-dol.html, sebagai halaman utama GitHub Pages.
-   - Jadikan folder pingdol sebuah repo git, commit semua file, dan beri tag v1.0.
-   - Buat repo GitHub PUBLIC bernama pingdol-v1.0, lalu push branch main dan tag-nya.
+   - Jadikan folder pingdol sebuah repo git dan commit semua file.
+   - Buat repo GitHub PUBLIC bernama pingdol-v1.0, lalu push branch main.
    - Nyalakan GitHub Pages dari branch main (folder root), pasang link-nya
      sebagai alamat website repo, dan pastikan halamannya bisa dibuka.
+   - Setelah semua file final, beri tag v1.0 pada commit terakhir dan push tag-nya.
+   - Buat GitHub Release "Ping Dol v1.0" dari tag v1.0, tandai sebagai Latest:
+     - Catatan rilis dalam Bahasa Indonesia: link main langsung, daftar fitur, dan isi repo.
+     - Lampirkan file ping-dol.html supaya bisa langsung diunduh.
 
-Setelah selesai, berikan link repo GitHub dan link GitHub Pages, lalu jelaskan singkat cara memainkannya.
+Setelah selesai, berikan link repo GitHub, link GitHub Pages, dan link Release v1.0,
+lalu jelaskan singkat cara memainkannya.
 ```
 
 ## Kenapa prompt ini lebih baik
@@ -70,7 +75,8 @@ Setelah selesai, berikan link repo GitHub dan link GitHub Pages, lalu jelaskan s
 | Perangkat | Tidak disebut | Responsif di HP dan laptop, mode gelap |
 | Bahasa | Tidak disebut | Bahasa Indonesia |
 | Hasil | Tidak disebut | Nama file, folder, dan penjelasan cara main |
-| Publikasi | Tidak disebut | Repo GitHub public dengan tag v1.0, bisa dimainkan online lewat GitHub Pages |
+| Publikasi | Tidak disebut | Repo GitHub public, bisa dimainkan online lewat GitHub Pages |
+| Rilis | Tidak disebut | Tag v1.0 di commit terakhir dan GitHub Release dengan catatan rilis dan file game |
 
 ## Tips menulis prompt game berikutnya
 
