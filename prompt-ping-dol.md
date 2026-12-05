@@ -45,7 +45,16 @@ Buatkan saya game Ping Dol (Tic-Tac-Toe / X dan O) berbasis web dalam satu file 
 6. Bahasa
    - Semua teks di dalam game memakai Bahasa Indonesia.
 
-Simpan file-nya dengan nama ping-dol.html di folder pingdol, lalu jelaskan singkat cara memainkannya.
+7. Publikasi ke GitHub
+   - Simpan game dengan nama ping-dol.html di folder pingdol, bersama file prompt ini.
+   - Buat README.md (Bahasa Indonesia) berisi link main langsung, cara main, fitur, dan daftar file.
+   - Buat index.html yang langsung membuka ping-dol.html, sebagai halaman utama GitHub Pages.
+   - Jadikan folder pingdol sebuah repo git, commit semua file, dan beri tag v1.0.
+   - Buat repo GitHub PUBLIC bernama pingdol-v1.0, lalu push branch main dan tag-nya.
+   - Nyalakan GitHub Pages dari branch main (folder root), pasang link-nya
+     sebagai alamat website repo, dan pastikan halamannya bisa dibuka.
+
+Setelah selesai, berikan link repo GitHub dan link GitHub Pages, lalu jelaskan singkat cara memainkannya.
 ```
 
 ## Kenapa prompt ini lebih baik
@@ -60,7 +69,8 @@ Simpan file-nya dengan nama ping-dol.html di folder pingdol, lalu jelaskan singk
 | Suara | Tidak ada | Bunyi untuk X, O, menang, kalah, seri, dan tombol nyala/mati |
 | Perangkat | Tidak disebut | Responsif di HP dan laptop, mode gelap |
 | Bahasa | Tidak disebut | Bahasa Indonesia |
-| Hasil | Tidak disebut | Nama file dan penjelasan cara main |
+| Hasil | Tidak disebut | Nama file, folder, dan penjelasan cara main |
+| Publikasi | Tidak disebut | Repo GitHub public dengan tag v1.0, bisa dimainkan online lewat GitHub Pages |
 
 ## Tips menulis prompt game berikutnya
 
@@ -69,5 +79,6 @@ Simpan file-nya dengan nama ping-dol.html di folder pingdol, lalu jelaskan singk
 3. **Jelaskan tampilan:** warna, tema, animasi, dan ukuran layar.
 4. **Daftar fiturnya dengan nomor** supaya tidak ada yang terlewat.
 5. **Sebut siapa pemainnya:** sendiri lawan komputer, atau berdua.
-6. **Sebut bahasa yang dipakai di dalam game.**
-7. **Sebut nama file dan lokasi penyimpanannya.**
+6. **Sebut mau dibagikan ke mana:** misalnya repo GitHub public dan GitHub Pages, supaya orang lain bisa langsung main lewat link.
+7. **Sebut bahasa yang dipakai di dalam game.**
+8. **Sebut nama file dan lokasi penyimpanannya.**
