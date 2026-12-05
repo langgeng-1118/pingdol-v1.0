@@ -47,7 +47,12 @@ Buatkan saya game Ping Dol (Tic-Tac-Toe / X dan O) berbasis web dalam satu file 
 
 7. Publikasi ke GitHub
    - Simpan game dengan nama ping-dol.html di folder pingdol, bersama file prompt ini.
-   - Buat README.md (Bahasa Indonesia) berisi link main langsung, cara main, fitur, dan daftar file.
+   - Buat README.md (Bahasa Indonesia) berisi:
+     - Link main langsung lewat GitHub Pages.
+     - Bagian "Unduh" dengan link Release v1.0
+       (https://github.com/<username>/pingdol-v1.0/releases/tag/v1.0) dan cara membuka file-nya.
+       Link ini sudah bisa ditulis sebelum release dibuat, karena alamatnya mengikuti nama tag.
+     - Cara main, daftar fitur, dan daftar file.
    - Buat index.html yang langsung membuka ping-dol.html, sebagai halaman utama GitHub Pages.
    - Jadikan folder pingdol sebuah repo git dan commit semua file.
    - Buat repo GitHub PUBLIC bernama pingdol-v1.0, lalu push branch main.
